@@ -1,0 +1,8 @@
+version,adopted,quality_heldout,quality_tuning,vm_seconds,http_seconds
+vm-V1-tfidf-body,True,0.2434,0.1579,0.1748,
+vm-V2-bm25-signals,True,0.5019,0.4163,0.4064,0.9166
+vm-V3-tuned,True,0.6372,0.5843,0.3313,
+vm-V4-tuned-stem,True,0.6335,0.6085,0.4030,
+vm-V5-fast,True,0.6335,0.6085,0.0714,0.4614
+vm-E1-title-prf,False,0.6526,0.6127,0.1633,
+rerank,False,0.6149,0.6113,,

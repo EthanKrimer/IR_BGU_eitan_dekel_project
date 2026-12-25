@@ -1,0 +1,481 @@
+version,timestamp,split,query,n_returned,p5,p10,f1_30,quality,seconds
+local-v01-default,2026-12-24T16:50:35,test,Ancient Egypt pyramids pharaohs,100,1.0,0.8,0.35,0.519,0.0533
+local-v01-default,2026-12-24T16:50:35,test,Fossil record paleontology evidence,100,0.6,0.7,0.423,0.496,0.0941
+local-v01-default,2026-12-24T16:50:35,test,Impressionism Monet Renoir,100,1.0,0.7,0.319,0.484,0.0296
+local-v01-default,2026-12-24T16:50:35,test,Industrial Revolution steam engines,100,0.8,0.7,0.347,0.484,0.0964
+local-v01-default,2026-12-24T16:50:35,test,Printing press invention Gutenberg,100,1.0,0.9,0.356,0.525,0.0645
+local-v01-default,2026-12-24T16:50:35,test,Renaissance architecture Florence Italy,100,0.8,0.8,0.5,0.615,0.0633
+local-v01-default,2026-12-24T16:50:36,test,Shakespeare plays Elizabethan theatre,100,0.6,0.5,0.304,0.404,0.098
+local-v01-default,2026-12-24T16:50:36,test,Stonehenge prehistoric monument,100,0.8,0.7,0.351,0.488,0.0364
+local-v01-default,2026-12-24T16:50:36,train,Ballet origins France Russia,100,0.6,0.5,0.214,0.315,0.1192
+local-v01-default,2026-12-24T16:50:36,train,Coffee history Ethiopia trade,100,0.4,0.4,0.302,0.344,0.1047
+local-v01-default,2026-12-24T16:50:36,train,Currency history gold standard,100,1.0,0.7,0.228,0.371,0.1165
+local-v01-default,2026-12-24T16:50:36,train,DNA double helix discovery,100,0.8,0.5,0.282,0.417,0.0505
+local-v01-default,2026-12-24T16:50:36,train,Fossil fuels climate change,100,0.8,0.7,0.343,0.48,0.0717
+local-v01-default,2026-12-24T16:50:36,train,Gothic literature Mary Shelley,100,0.6,0.4,0.139,0.226,0.0645
+local-v01-default,2026-12-24T16:50:36,train,Great Fire of London 1666,100,1.0,1.0,0.493,0.66,0.1123
+local-v01-default,2026-12-24T16:50:36,train,Green Revolution agriculture yield,100,1.0,0.9,0.506,0.672,0.071
+local-v01-default,2026-12-24T16:50:36,train,Mount Everest climbing expeditions,100,1.0,0.9,0.473,0.642,0.0548
+local-v01-default,2026-12-24T16:50:36,train,Nanotechnology materials science,100,0.8,0.8,0.444,0.571,0.0658
+local-v01-default,2026-12-24T16:50:36,train,Photography invention Daguerre,100,0.6,0.4,0.25,0.353,0.0374
+local-v01-default,2026-12-24T16:50:37,train,Quantum computing future technology,100,0.4,0.5,0.358,0.378,0.0819
+local-v01-default,2026-12-24T16:50:37,train,Renaissance art Leonardo da Vinci,100,0.6,0.4,0.266,0.369,0.0659
+local-v01-default,2026-12-24T16:50:37,train,Robotics automation industry,100,1.0,0.7,0.384,0.555,0.0576
+local-v01-default,2026-12-24T16:50:37,train,Roman aqueducts engineering innovation,100,0.2,0.3,0.128,0.156,0.0799
+local-v01-default,2026-12-24T16:50:37,train,Samurai code Bushido Japan,100,0.8,0.7,0.27,0.404,0.0583
+local-v01-default,2026-12-24T16:50:37,train,Silk Road trade cultural exchange,100,0.8,0.5,0.233,0.361,0.108
+local-v01-default,2026-12-24T16:50:37,train,Solar eclipse astronomy observation,100,0.8,0.7,0.237,0.366,0.0456
+local-v01-default,2026-12-24T16:50:37,train,Steam locomotive transportation history,100,0.2,0.1,0.104,0.137,0.1043
+local-v01-default,2026-12-24T16:50:37,train,Television invention broadcast media,100,0.4,0.2,0.202,0.268,0.0956
+local-v01-default,2026-12-24T16:50:37,train,Viking exploration North America,100,0.6,0.6,0.266,0.369,0.1122
+local-v01-default,2026-12-24T16:50:37,train,Wright brothers first flight,100,1.0,0.9,0.594,0.745,0.1643
+v01-default,2026-12-24T16:54:13,test,Ancient Egypt pyramids pharaohs,100,1.0,0.8,0.35,0.519,0.7243
+v01-default,2026-12-24T16:54:14,test,Fossil record paleontology evidence,100,0.6,0.7,0.423,0.496,1.0186
+v01-default,2026-12-24T16:54:15,test,Impressionism Monet Renoir,100,1.0,0.7,0.319,0.484,0.5309
+v01-default,2026-12-24T16:54:16,test,Industrial Revolution steam engines,100,0.8,0.7,0.347,0.484,1.044
+v01-default,2026-12-24T16:54:17,test,Printing press invention Gutenberg,100,1.0,0.9,0.356,0.525,0.9465
+v01-default,2026-12-24T16:54:17,test,Renaissance architecture Florence Italy,100,0.8,0.8,0.5,0.615,0.8727
+v01-default,2026-12-24T16:54:19,test,Shakespeare plays Elizabethan theatre,100,0.6,0.5,0.304,0.404,1.1059
+v01-default,2026-12-24T16:54:19,test,Stonehenge prehistoric monument,100,0.8,0.7,0.351,0.488,0.6992
+v01-default,2026-12-24T16:54:20,train,Ballet origins France Russia,100,0.6,0.5,0.214,0.315,1.1249
+v01-default,2026-12-24T16:54:21,train,Coffee history Ethiopia trade,100,0.4,0.4,0.302,0.344,1.079
+v01-default,2026-12-24T16:54:23,train,Currency history gold standard,100,1.0,0.7,0.228,0.371,1.1721
+v01-default,2026-12-24T16:54:23,train,DNA double helix discovery,100,0.8,0.5,0.282,0.417,0.8194
+v01-default,2026-12-24T16:54:24,train,Fossil fuels climate change,100,0.8,0.7,0.343,0.48,0.9652
+v01-default,2026-12-24T16:54:25,train,Gothic literature Mary Shelley,100,0.6,0.4,0.139,0.226,0.8485
+v01-default,2026-12-24T16:54:26,train,Great Fire of London 1666,100,1.0,1.0,0.493,0.66,1.1575
+v01-default,2026-12-24T16:54:27,train,Green Revolution agriculture yield,100,1.0,0.9,0.506,0.672,0.9189
+v01-default,2026-12-24T16:54:28,train,Mount Everest climbing expeditions,100,1.0,0.9,0.473,0.642,0.7684
+v01-default,2026-12-24T16:54:29,train,Nanotechnology materials science,100,0.8,0.8,0.444,0.571,1.0521
+v01-default,2026-12-24T16:54:30,train,Photography invention Daguerre,100,0.6,0.4,0.25,0.353,1.0782
+v01-default,2026-12-24T16:54:32,train,Quantum computing future technology,100,0.4,0.5,0.358,0.378,1.2976
+v01-default,2026-12-24T16:54:32,train,Renaissance art Leonardo da Vinci,100,0.6,0.4,0.266,0.369,0.8222
+v01-default,2026-12-24T16:54:33,train,Robotics automation industry,100,1.0,0.7,0.384,0.555,0.7135
+v01-default,2026-12-24T16:54:34,train,Roman aqueducts engineering innovation,100,0.2,0.3,0.128,0.156,0.8187
+v01-default,2026-12-24T16:54:35,train,Samurai code Bushido Japan,100,0.8,0.7,0.27,0.404,0.7183
+v01-default,2026-12-24T16:54:36,train,Silk Road trade cultural exchange,100,0.8,0.5,0.233,0.361,0.9127
+v01-default,2026-12-24T16:54:36,train,Solar eclipse astronomy observation,100,0.8,0.7,0.237,0.366,0.6291
+v01-default,2026-12-24T16:54:37,train,Steam locomotive transportation history,100,0.2,0.1,0.104,0.137,0.9157
+v01-default,2026-12-24T16:54:38,train,Television invention broadcast media,100,0.4,0.2,0.202,0.268,0.816
+v01-default,2026-12-24T16:54:39,train,Viking exploration North America,100,0.6,0.6,0.266,0.369,0.9241
+v01-default,2026-12-24T16:54:40,train,Wright brothers first flight,100,1.0,0.9,0.594,0.745,1.0053
+v01-tfidf-search_body,2026-12-24T16:54:41,test,Ancient Egypt pyramids pharaohs,100,0.2,0.2,0.075,0.109,0.6078
+v01-tfidf-search_body,2026-12-24T16:54:41,test,Fossil record paleontology evidence,100,0.0,0.0,0.057,0.0,0.5364
+v01-tfidf-search_body,2026-12-24T16:54:41,test,Impressionism Monet Renoir,100,0.4,0.3,0.289,0.336,0.402
+v01-tfidf-search_body,2026-12-24T16:54:42,test,Industrial Revolution steam engines,100,0.4,0.4,0.266,0.32,0.4713
+v01-tfidf-search_body,2026-12-24T16:54:42,test,Printing press invention Gutenberg,100,0.4,0.4,0.219,0.283,0.4944
+v01-tfidf-search_body,2026-12-24T16:54:43,test,Renaissance architecture Florence Italy,100,0.6,0.4,0.184,0.282,0.4813
+v01-tfidf-search_body,2026-12-24T16:54:43,test,Shakespeare plays Elizabethan theatre,100,0.4,0.3,0.152,0.22,0.4844
+v01-tfidf-search_body,2026-12-24T16:54:44,test,Stonehenge prehistoric monument,100,0.6,0.5,0.297,0.397,0.4813
+v01-tfidf-search_body,2026-12-24T16:54:44,train,Ballet origins France Russia,100,0.0,0.1,0.133,0.0,0.6108
+v01-tfidf-search_body,2026-12-24T16:54:45,train,Coffee history Ethiopia trade,100,0.6,0.6,0.302,0.402,0.4525
+v01-tfidf-search_body,2026-12-24T16:54:45,train,Currency history gold standard,100,0.0,0.1,0.101,0.0,0.5085
+v01-tfidf-search_body,2026-12-24T16:54:46,train,DNA double helix discovery,100,0.4,0.3,0.225,0.288,0.7644
+v01-tfidf-search_body,2026-12-24T16:54:47,train,Fossil fuels climate change,100,0.4,0.2,0.114,0.177,0.8653
+v01-tfidf-search_body,2026-12-24T16:54:48,train,Gothic literature Mary Shelley,100,0.2,0.1,0.083,0.117,0.774
+v01-tfidf-search_body,2026-12-24T16:54:49,train,Great Fire of London 1666,100,0.4,0.5,0.202,0.268,1.0339
+v01-tfidf-search_body,2026-12-24T16:54:50,train,Green Revolution agriculture yield,100,0.0,0.2,0.076,0.0,0.7585
+v01-tfidf-search_body,2026-12-24T16:54:50,train,Mount Everest climbing expeditions,100,0.2,0.2,0.211,0.205,0.5697
+v01-tfidf-search_body,2026-12-24T16:54:51,train,Nanotechnology materials science,100,1.0,0.8,0.278,0.435,0.7317
+v01-tfidf-search_body,2026-12-24T16:54:51,train,Photography invention Daguerre,100,0.4,0.4,0.25,0.308,0.496
+v01-tfidf-search_body,2026-12-24T16:54:52,train,Quantum computing future technology,100,0.4,0.3,0.269,0.322,0.818
+v01-tfidf-search_body,2026-12-24T16:54:53,train,Renaissance art Leonardo da Vinci,100,0.0,0.1,0.107,0.0,0.6569
+v01-tfidf-search_body,2026-12-24T16:54:54,train,Robotics automation industry,100,0.4,0.4,0.246,0.305,0.6661
+v01-tfidf-search_body,2026-12-24T16:54:54,train,Roman aqueducts engineering innovation,100,0.0,0.1,0.077,0.0,0.772
+v01-tfidf-search_body,2026-12-24T16:54:55,train,Samurai code Bushido Japan,100,0.6,0.5,0.244,0.347,0.9706
+v01-tfidf-search_body,2026-12-24T16:54:56,train,Silk Road trade cultural exchange,100,0.4,0.2,0.104,0.165,1.135
+v01-tfidf-search_body,2026-12-24T16:54:57,train,Solar eclipse astronomy observation,100,0.0,0.0,0.052,0.0,0.7164
+v01-tfidf-search_body,2026-12-24T16:54:58,train,Steam locomotive transportation history,100,0.0,0.1,0.026,0.0,0.9112
+v01-tfidf-search_body,2026-12-24T16:54:59,train,Television invention broadcast media,100,0.0,0.1,0.101,0.0,0.9862
+v01-tfidf-search_body,2026-12-24T16:55:00,train,Viking exploration North America,100,0.0,0.1,0.08,0.0,0.8563
+v01-tfidf-search_body,2026-12-24T16:55:02,train,Wright brothers first flight,100,0.4,0.2,0.081,0.135,2.0429
+local-v02-tuned-nostem,2026-12-24T17:05:14,test,Ancient Egypt pyramids pharaohs,100,0.8,0.8,0.45,0.576,0.9479
+local-v02-tuned-nostem,2026-12-24T17:05:14,test,Fossil record paleontology evidence,100,1.0,0.7,0.45,0.621,0.0191
+local-v02-tuned-nostem,2026-12-24T17:05:14,test,Impressionism Monet Renoir,100,1.0,0.8,0.522,0.686,0.0034
+local-v02-tuned-nostem,2026-12-24T17:05:14,test,Industrial Revolution steam engines,100,1.0,0.9,0.454,0.624,0.0152
+local-v02-tuned-nostem,2026-12-24T17:05:14,test,Printing press invention Gutenberg,100,1.0,1.0,0.575,0.73,0.0126
+local-v02-tuned-nostem,2026-12-24T17:05:14,test,Renaissance architecture Florence Italy,100,1.0,0.9,0.5,0.667,0.0158
+local-v02-tuned-nostem,2026-12-24T17:05:14,test,Shakespeare plays Elizabethan theatre,100,0.8,0.7,0.38,0.515,0.014
+local-v02-tuned-nostem,2026-12-24T17:05:14,test,Stonehenge prehistoric monument,100,1.0,0.9,0.514,0.679,0.0038
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Ballet origins France Russia,100,0.8,0.6,0.373,0.509,0.0214
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Coffee history Ethiopia trade,100,1.0,0.8,0.575,0.73,0.0085
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Currency history gold standard,100,1.0,0.9,0.431,0.602,0.0143
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,DNA double helix discovery,100,0.8,0.8,0.479,0.599,0.0093
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Fossil fuels climate change,100,1.0,0.9,0.4,0.571,0.011
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Gothic literature Mary Shelley,100,0.6,0.6,0.417,0.492,0.0134
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Great Fire of London 1666,100,1.0,1.0,0.58,0.734,0.0343
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Green Revolution agriculture yield,100,1.0,1.0,0.582,0.736,0.0159
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Mount Everest climbing expeditions,100,1.0,0.9,0.553,0.712,0.0074
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Nanotechnology materials science,100,0.8,0.8,0.5,0.615,0.0115
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Photography invention Daguerre,100,1.0,0.8,0.473,0.642,0.0036
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Quantum computing future technology,100,0.6,0.4,0.328,0.424,0.0173
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Renaissance art Leonardo da Vinci,100,1.0,1.0,0.613,0.76,0.0126
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Robotics automation industry,100,1.0,0.6,0.521,0.685,0.0088
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Roman aqueducts engineering innovation,100,0.6,0.7,0.359,0.449,0.014
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Samurai code Bushido Japan,100,1.0,0.9,0.378,0.549,0.0131
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Silk Road trade cultural exchange,100,1.0,0.8,0.389,0.56,0.0272
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Solar eclipse astronomy observation,100,0.8,0.8,0.395,0.529,0.0044
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Steam locomotive transportation history,100,0.4,0.3,0.156,0.224,0.007
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Television invention broadcast media,100,0.8,0.5,0.278,0.413,0.0251
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Viking exploration North America,100,0.8,0.8,0.506,0.62,0.034
+local-v02-tuned-nostem,2026-12-24T17:05:14,train,Wright brothers first flight,100,0.8,0.9,0.622,0.7,0.012
+local-v03-tuned-stem,2026-12-24T17:05:14,test,Ancient Egypt pyramids pharaohs,100,1.0,1.0,0.6,0.75,0.0092
+local-v03-tuned-stem,2026-12-24T17:05:14,test,Fossil record paleontology evidence,100,1.0,0.9,0.535,0.697,0.0257
+local-v03-tuned-stem,2026-12-24T17:05:14,test,Impressionism Monet Renoir,100,1.0,0.8,0.493,0.66,0.0012
+local-v03-tuned-stem,2026-12-24T17:05:14,test,Industrial Revolution steam engines,100,1.0,0.8,0.347,0.515,0.0281
+local-v03-tuned-stem,2026-12-24T17:05:14,test,Printing press invention Gutenberg,100,1.0,0.9,0.548,0.708,0.0166
+local-v03-tuned-stem,2026-12-24T17:05:15,test,Renaissance architecture Florence Italy,100,1.0,0.9,0.473,0.642,0.0156
+local-v03-tuned-stem,2026-12-24T17:05:15,test,Shakespeare plays Elizabethan theatre,100,0.8,0.7,0.355,0.492,0.0308
+local-v03-tuned-stem,2026-12-24T17:05:15,test,Stonehenge prehistoric monument,100,1.0,0.8,0.433,0.604,0.0047
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Ballet origins France Russia,100,1.0,0.9,0.454,0.624,0.0344
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Coffee history Ethiopia trade,100,1.0,0.8,0.521,0.685,0.033
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Currency history gold standard,100,1.0,0.9,0.481,0.65,0.0364
+local-v03-tuned-stem,2026-12-24T17:05:15,train,DNA double helix discovery,100,0.8,0.8,0.507,0.621,0.0108
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Fossil fuels climate change,100,1.0,0.9,0.457,0.627,0.0187
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Gothic literature Mary Shelley,100,0.6,0.6,0.444,0.51,0.0153
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Great Fire of London 1666,100,1.0,1.0,0.637,0.778,0.0334
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Green Revolution agriculture yield,100,1.0,1.0,0.557,0.715,0.0187
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Mount Everest climbing expeditions,100,1.0,0.8,0.553,0.712,0.0114
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Nanotechnology materials science,100,1.0,0.9,0.444,0.615,0.016
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Photography invention Daguerre,100,1.0,0.9,0.527,0.69,0.0052
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Quantum computing future technology,100,0.6,0.7,0.507,0.55,0.0232
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Renaissance art Leonardo da Vinci,100,1.0,0.9,0.613,0.76,0.0161
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Robotics automation industry,100,0.8,0.7,0.411,0.543,0.0131
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Roman aqueducts engineering innovation,100,0.6,0.6,0.359,0.449,0.0224
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Samurai code Bushido Japan,100,1.0,0.8,0.378,0.549,0.0135
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Silk Road trade cultural exchange,100,0.8,0.7,0.442,0.569,0.0336
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Solar eclipse astronomy observation,100,0.8,0.7,0.395,0.529,0.0086
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Steam locomotive transportation history,100,0.6,0.4,0.311,0.41,0.0302
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Television invention broadcast media,100,0.8,0.5,0.228,0.355,0.029
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Viking exploration North America,100,0.8,0.9,0.56,0.659,0.0347
+local-v03-tuned-stem,2026-12-24T17:05:15,train,Wright brothers first flight,100,1.0,0.9,0.648,0.786,0.0556
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,test,Ancient Egypt pyramids pharaohs,100,1.0,1.0,0.6,0.75,1.0329
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,test,Fossil record paleontology evidence,100,1.0,0.9,0.535,0.697,0.0154
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,test,Impressionism Monet Renoir,100,1.0,0.8,0.493,0.66,0.0016
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,test,Industrial Revolution steam engines,100,1.0,0.8,0.347,0.515,0.0143
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,test,Printing press invention Gutenberg,100,1.0,0.9,0.548,0.708,0.0103
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,test,Renaissance architecture Florence Italy,100,1.0,0.9,0.473,0.642,0.0092
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,test,Shakespeare plays Elizabethan theatre,100,0.8,0.7,0.355,0.492,0.015
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,test,Stonehenge prehistoric monument,100,1.0,0.8,0.433,0.604,0.004
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Ballet origins France Russia,100,1.0,0.9,0.454,0.624,0.0174
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Coffee history Ethiopia trade,100,1.0,0.8,0.521,0.685,0.0175
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Currency history gold standard,100,1.0,0.9,0.481,0.65,0.0203
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,DNA double helix discovery,100,0.8,0.8,0.507,0.621,0.008
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Fossil fuels climate change,100,1.0,0.9,0.457,0.627,0.0118
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Gothic literature Mary Shelley,100,0.6,0.6,0.444,0.51,0.0098
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Great Fire of London 1666,100,1.0,1.0,0.637,0.778,0.0177
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Green Revolution agriculture yield,100,1.0,1.0,0.557,0.715,0.0117
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Mount Everest climbing expeditions,100,1.0,0.8,0.553,0.712,0.0107
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Nanotechnology materials science,100,1.0,0.9,0.444,0.615,0.0139
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Photography invention Daguerre,100,1.0,0.9,0.527,0.69,0.0057
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Quantum computing future technology,100,0.6,0.7,0.507,0.55,0.0174
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Renaissance art Leonardo da Vinci,100,1.0,0.9,0.613,0.76,0.015
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Robotics automation industry,100,0.8,0.7,0.411,0.543,0.0145
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Roman aqueducts engineering innovation,100,0.6,0.6,0.359,0.449,0.0162
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Samurai code Bushido Japan,100,1.0,0.8,0.378,0.549,0.01
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Silk Road trade cultural exchange,100,0.8,0.7,0.442,0.569,0.0189
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Solar eclipse astronomy observation,100,0.8,0.7,0.395,0.529,0.0079
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Steam locomotive transportation history,100,0.6,0.4,0.311,0.41,0.0163
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Television invention broadcast media,100,0.8,0.5,0.228,0.355,0.0183
+local-v04-default-is-v03-fast,2026-12-24T17:19:04,train,Viking exploration North America,100,0.8,0.9,0.56,0.659,0.0196
+local-v04-default-is-v03-fast,2026-12-24T17:19:05,train,Wright brothers first flight,100,1.0,0.9,0.648,0.786,0.0265
+v03-tuned-stem-fast,2026-12-24T17:22:26,test,Ancient Egypt pyramids pharaohs,100,1.0,1.0,0.6,0.75,0.4418
+v03-tuned-stem-fast,2026-12-24T17:22:26,test,Fossil record paleontology evidence,100,1.0,0.9,0.535,0.697,0.4432
+v03-tuned-stem-fast,2026-12-24T17:22:27,test,Impressionism Monet Renoir,100,1.0,0.8,0.493,0.66,0.3438
+v03-tuned-stem-fast,2026-12-24T17:22:27,test,Industrial Revolution steam engines,100,1.0,0.8,0.347,0.515,0.4297
+v03-tuned-stem-fast,2026-12-24T17:22:28,test,Printing press invention Gutenberg,100,1.0,0.9,0.548,0.708,0.3857
+v03-tuned-stem-fast,2026-12-24T17:22:28,test,Renaissance architecture Florence Italy,100,1.0,0.9,0.473,0.642,0.3965
+v03-tuned-stem-fast,2026-12-24T17:22:28,test,Shakespeare plays Elizabethan theatre,100,0.8,0.7,0.355,0.492,0.4271
+v03-tuned-stem-fast,2026-12-24T17:22:29,test,Stonehenge prehistoric monument,100,1.0,0.8,0.433,0.604,0.3539
+v03-tuned-stem-fast,2026-12-24T17:22:29,train,Ballet origins France Russia,100,1.0,0.9,0.454,0.624,0.4697
+v03-tuned-stem-fast,2026-12-24T17:22:30,train,Coffee history Ethiopia trade,100,1.0,0.8,0.521,0.685,0.4377
+v03-tuned-stem-fast,2026-12-24T17:22:30,train,Currency history gold standard,100,1.0,0.9,0.481,0.65,0.4518
+v03-tuned-stem-fast,2026-12-24T17:22:30,train,DNA double helix discovery,100,0.8,0.8,0.507,0.621,0.3678
+v03-tuned-stem-fast,2026-12-24T17:22:31,train,Fossil fuels climate change,100,1.0,0.9,0.457,0.627,0.3968
+v03-tuned-stem-fast,2026-12-24T17:22:31,train,Gothic literature Mary Shelley,100,0.6,0.6,0.444,0.51,0.3947
+v03-tuned-stem-fast,2026-12-24T17:22:32,train,Great Fire of London 1666,100,1.0,1.0,0.637,0.778,0.4337
+v03-tuned-stem-fast,2026-12-24T17:22:32,train,Green Revolution agriculture yield,100,1.0,1.0,0.557,0.715,0.3877
+v03-tuned-stem-fast,2026-12-24T17:22:32,train,Mount Everest climbing expeditions,100,1.0,0.8,0.553,0.712,0.3723
+v03-tuned-stem-fast,2026-12-24T17:22:33,train,Nanotechnology materials science,100,1.0,0.9,0.444,0.615,0.4372
+v03-tuned-stem-fast,2026-12-24T17:22:33,train,Photography invention Daguerre,100,1.0,0.9,0.527,0.69,0.3658
+v03-tuned-stem-fast,2026-12-24T17:22:34,train,Quantum computing future technology,100,0.6,0.7,0.507,0.55,0.4076
+v03-tuned-stem-fast,2026-12-24T17:22:34,train,Renaissance art Leonardo da Vinci,100,1.0,0.9,0.613,0.76,0.4071
+v03-tuned-stem-fast,2026-12-24T17:22:34,train,Robotics automation industry,100,0.8,0.7,0.411,0.543,0.4024
+v03-tuned-stem-fast,2026-12-24T17:22:35,train,Roman aqueducts engineering innovation,100,0.6,0.6,0.359,0.449,0.4126
+v03-tuned-stem-fast,2026-12-24T17:22:35,train,Samurai code Bushido Japan,100,1.0,0.8,0.378,0.549,0.398
+v03-tuned-stem-fast,2026-12-24T17:22:36,train,Silk Road trade cultural exchange,100,0.8,0.7,0.442,0.569,0.4486
+v03-tuned-stem-fast,2026-12-24T17:22:36,train,Solar eclipse astronomy observation,100,0.8,0.7,0.395,0.529,0.3677
+v03-tuned-stem-fast,2026-12-24T17:22:37,train,Steam locomotive transportation history,100,0.6,0.4,0.311,0.41,0.4377
+v03-tuned-stem-fast,2026-12-24T17:22:37,train,Television invention broadcast media,100,0.8,0.5,0.228,0.355,0.4347
+v03-tuned-stem-fast,2026-12-24T17:22:37,train,Viking exploration North America,100,0.8,0.9,0.56,0.659,0.4649
+v03-tuned-stem-fast,2026-12-24T17:22:38,train,Wright brothers first flight,100,1.0,0.9,0.648,0.786,0.506
+v03-fast-search_body,2026-12-24T17:22:38,test,Ancient Egypt pyramids pharaohs,100,0.2,0.2,0.075,0.109,0.3598
+v03-fast-search_body,2026-12-24T17:22:39,test,Fossil record paleontology evidence,100,0.0,0.0,0.057,0.0,0.4088
+v03-fast-search_body,2026-12-24T17:22:39,test,Impressionism Monet Renoir,100,0.4,0.3,0.289,0.336,0.3606
+v03-fast-search_body,2026-12-24T17:22:40,test,Industrial Revolution steam engines,100,0.4,0.4,0.266,0.32,0.3656
+v03-fast-search_body,2026-12-24T17:22:40,test,Printing press invention Gutenberg,100,0.4,0.4,0.219,0.283,0.37
+v03-fast-search_body,2026-12-24T17:22:40,test,Renaissance architecture Florence Italy,100,0.6,0.4,0.184,0.282,0.378
+v03-fast-search_body,2026-12-24T17:22:41,test,Shakespeare plays Elizabethan theatre,100,0.4,0.3,0.152,0.22,0.3881
+v03-fast-search_body,2026-12-24T17:22:41,test,Stonehenge prehistoric monument,100,0.6,0.5,0.297,0.397,0.3491
+v03-fast-search_body,2026-12-24T17:22:41,train,Ballet origins France Russia,100,0.0,0.1,0.133,0.0,0.3919
+v03-fast-search_body,2026-12-24T17:22:42,train,Coffee history Ethiopia trade,100,0.6,0.6,0.302,0.402,0.3877
+v03-fast-search_body,2026-12-24T17:22:42,train,Currency history gold standard,100,0.0,0.1,0.101,0.0,0.3849
+v03-fast-search_body,2026-12-24T17:22:43,train,DNA double helix discovery,100,0.4,0.3,0.225,0.288,0.3626
+v03-fast-search_body,2026-12-24T17:22:43,train,Fossil fuels climate change,100,0.4,0.2,0.114,0.177,0.3816
+v03-fast-search_body,2026-12-24T17:22:43,train,Gothic literature Mary Shelley,100,0.2,0.1,0.083,0.117,0.3749
+v03-fast-search_body,2026-12-24T17:22:44,train,Great Fire of London 1666,100,0.4,0.5,0.202,0.268,0.4259
+v03-fast-search_body,2026-12-24T17:22:44,train,Green Revolution agriculture yield,100,0.0,0.2,0.076,0.0,0.3753
+v03-fast-search_body,2026-12-24T17:22:44,train,Mount Everest climbing expeditions,100,0.2,0.2,0.211,0.205,0.3527
+v03-fast-search_body,2026-12-24T17:22:45,train,Nanotechnology materials science,100,1.0,0.8,0.278,0.435,0.3812
+v03-fast-search_body,2026-12-24T17:22:45,train,Photography invention Daguerre,100,0.4,0.4,0.25,0.308,0.3624
+v03-fast-search_body,2026-12-24T17:22:46,train,Quantum computing future technology,100,0.4,0.3,0.269,0.322,0.3838
+v03-fast-search_body,2026-12-24T17:22:46,train,Renaissance art Leonardo da Vinci,100,0.0,0.1,0.107,0.0,0.3737
+v03-fast-search_body,2026-12-24T17:22:46,train,Robotics automation industry,100,0.4,0.4,0.246,0.305,0.3849
+v03-fast-search_body,2026-12-24T17:22:47,train,Roman aqueducts engineering innovation,100,0.0,0.1,0.077,0.0,0.3708
+v03-fast-search_body,2026-12-24T17:22:47,train,Samurai code Bushido Japan,100,0.6,0.5,0.244,0.347,0.3785
+v03-fast-search_body,2026-12-24T17:22:48,train,Silk Road trade cultural exchange,100,0.4,0.2,0.104,0.165,0.414
+v03-fast-search_body,2026-12-24T17:22:48,train,Solar eclipse astronomy observation,100,0.0,0.0,0.052,0.0,0.3549
+v03-fast-search_body,2026-12-24T17:22:48,train,Steam locomotive transportation history,100,0.0,0.1,0.026,0.0,0.3612
+v03-fast-search_body,2026-12-24T17:22:49,train,Television invention broadcast media,100,0.0,0.1,0.101,0.0,0.4298
+v03-fast-search_body,2026-12-24T17:22:49,train,Viking exploration North America,100,0.0,0.1,0.08,0.0,0.4274
+v03-fast-search_body,2026-12-24T17:22:49,train,Wright brothers first flight,100,0.4,0.2,0.081,0.135,0.3702
+http-V5-fast,2026-12-24T17:43:16,test,Ancient Egypt pyramids pharaohs,100,1.0,1.0,0.6,0.75,1.5133
+http-V5-fast,2026-12-24T17:43:16,test,Fossil record paleontology evidence,100,1.0,0.9,0.535,0.697,0.4472
+http-V5-fast,2026-12-24T17:43:17,test,Impressionism Monet Renoir,100,1.0,0.8,0.493,0.66,0.3562
+http-V5-fast,2026-12-24T17:43:17,test,Industrial Revolution steam engines,100,1.0,0.8,0.347,0.515,0.4855
+http-V5-fast,2026-12-24T17:43:18,test,Printing press invention Gutenberg,100,1.0,0.9,0.548,0.708,0.3973
+http-V5-fast,2026-12-24T17:43:18,test,Renaissance architecture Florence Italy,100,1.0,0.9,0.473,0.642,0.389
+http-V5-fast,2026-12-24T17:43:19,test,Shakespeare plays Elizabethan theatre,100,0.8,0.7,0.355,0.492,0.4374
+http-V5-fast,2026-12-24T17:43:19,test,Stonehenge prehistoric monument,100,1.0,0.8,0.433,0.604,0.3544
+http-V5-fast,2026-12-24T17:43:19,train,Ballet origins France Russia,100,1.0,0.9,0.454,0.624,0.4838
+http-V5-fast,2026-12-24T17:43:20,train,Coffee history Ethiopia trade,100,1.0,0.8,0.521,0.685,0.4349
+http-V5-fast,2026-12-24T17:43:20,train,Currency history gold standard,100,1.0,0.9,0.481,0.65,0.4544
+http-V5-fast,2026-12-24T17:43:21,train,DNA double helix discovery,100,0.8,0.8,0.507,0.621,0.3764
+http-V5-fast,2026-12-24T17:43:21,train,Fossil fuels climate change,100,1.0,0.9,0.457,0.627,0.4046
+http-V5-fast,2026-12-24T17:43:21,train,Gothic literature Mary Shelley,100,0.6,0.6,0.444,0.51,0.4079
+http-V5-fast,2026-12-24T17:43:22,train,Great Fire of London 1666,100,1.0,1.0,0.637,0.778,0.6282
+http-V5-fast,2026-12-24T17:43:22,train,Green Revolution agriculture yield,100,1.0,1.0,0.557,0.715,0.3916
+http-V5-fast,2026-12-24T17:43:23,train,Mount Everest climbing expeditions,100,1.0,0.8,0.553,0.712,0.3801
+http-V5-fast,2026-12-24T17:43:23,train,Nanotechnology materials science,100,1.0,0.9,0.444,0.615,0.4907
+http-V5-fast,2026-12-24T17:43:24,train,Photography invention Daguerre,100,1.0,0.9,0.527,0.69,0.3546
+http-V5-fast,2026-12-24T17:43:24,train,Quantum computing future technology,100,0.6,0.7,0.507,0.55,0.4336
+http-V5-fast,2026-12-24T17:43:25,train,Renaissance art Leonardo da Vinci,100,1.0,0.9,0.613,0.76,0.3904
+http-V5-fast,2026-12-24T17:43:25,train,Robotics automation industry,100,0.8,0.7,0.411,0.543,0.3792
+http-V5-fast,2026-12-24T17:43:25,train,Roman aqueducts engineering innovation,100,0.6,0.6,0.359,0.449,0.4042
+http-V5-fast,2026-12-24T17:43:26,train,Samurai code Bushido Japan,100,1.0,0.8,0.378,0.549,0.3885
+http-V5-fast,2026-12-24T17:43:26,train,Silk Road trade cultural exchange,100,0.8,0.7,0.442,0.569,0.4425
+http-V5-fast,2026-12-24T17:43:27,train,Solar eclipse astronomy observation,100,0.8,0.7,0.395,0.529,0.3641
+http-V5-fast,2026-12-24T17:43:27,train,Steam locomotive transportation history,100,0.6,0.4,0.311,0.41,0.4479
+http-V5-fast,2026-12-24T17:43:27,train,Television invention broadcast media,100,0.8,0.5,0.228,0.355,0.4295
+http-V5-fast,2026-12-24T17:43:28,train,Viking exploration North America,100,0.8,0.9,0.56,0.659,0.4517
+http-V5-fast,2026-12-24T17:43:28,train,Wright brothers first flight,100,1.0,0.9,0.648,0.786,0.5225
+http-V6-bodyfix-search_body,2026-12-24T18:46:31,test,Ancient Egypt pyramids pharaohs,100,0.2,0.2,0.075,0.109,0.4409
+http-V6-bodyfix-search_body,2026-12-24T18:46:31,test,Fossil record paleontology evidence,100,0.0,0.0,0.057,0.0,0.3942
+http-V6-bodyfix-search_body,2026-12-24T18:46:31,test,Impressionism Monet Renoir,100,0.4,0.3,0.289,0.336,0.4148
+http-V6-bodyfix-search_body,2026-12-24T18:46:32,test,Industrial Revolution steam engines,100,0.4,0.4,0.266,0.32,0.396
+http-V6-bodyfix-search_body,2026-12-24T18:46:32,test,Printing press invention Gutenberg,100,0.4,0.4,0.219,0.283,0.3758
+http-V6-bodyfix-search_body,2026-12-24T18:46:33,test,Renaissance architecture Florence Italy,100,0.6,0.4,0.184,0.282,0.3817
+http-V6-bodyfix-search_body,2026-12-24T18:46:33,test,Shakespeare plays Elizabethan theatre,100,0.4,0.3,0.152,0.22,0.3799
+http-V6-bodyfix-search_body,2026-12-24T18:46:33,test,Stonehenge prehistoric monument,100,0.6,0.5,0.297,0.397,0.4086
+http-V6-bodyfix-search_body,2026-12-24T18:46:34,train,Ballet origins France Russia,100,0.0,0.1,0.133,0.0,0.421
+http-V6-bodyfix-search_body,2026-12-24T18:46:34,train,Coffee history Ethiopia trade,100,0.6,0.6,0.302,0.402,0.3659
+http-V6-bodyfix-search_body,2026-12-24T18:46:35,train,Currency history gold standard,100,0.0,0.1,0.101,0.0,0.3909
+http-V6-bodyfix-search_body,2026-12-24T18:46:35,train,DNA double helix discovery,100,0.4,0.3,0.225,0.288,0.369
+http-V6-bodyfix-search_body,2026-12-24T18:46:35,train,Fossil fuels climate change,100,0.4,0.2,0.114,0.177,0.3843
+http-V6-bodyfix-search_body,2026-12-24T18:46:36,train,Gothic literature Mary Shelley,100,0.2,0.1,0.083,0.117,0.3959
+http-V6-bodyfix-search_body,2026-12-24T18:46:36,train,Great Fire of London 1666,100,0.4,0.5,0.202,0.268,0.4461
+http-V6-bodyfix-search_body,2026-12-24T18:46:37,train,Green Revolution agriculture yield,100,0.0,0.2,0.076,0.0,0.4052
+http-V6-bodyfix-search_body,2026-12-24T18:46:37,train,Mount Everest climbing expeditions,100,0.2,0.2,0.211,0.205,0.3557
+http-V6-bodyfix-search_body,2026-12-24T18:46:37,train,Nanotechnology materials science,100,1.0,0.8,0.278,0.435,0.3832
+http-V6-bodyfix-search_body,2026-12-24T18:46:38,train,Photography invention Daguerre,100,0.4,0.4,0.25,0.308,0.3443
+http-V6-bodyfix-search_body,2026-12-24T18:46:38,train,Quantum computing future technology,100,0.4,0.3,0.269,0.322,0.3957
+http-V6-bodyfix-search_body,2026-12-24T18:46:38,train,Renaissance art Leonardo da Vinci,100,0.0,0.1,0.107,0.0,0.4019
+http-V6-bodyfix-search_body,2026-12-24T18:46:39,train,Robotics automation industry,100,0.4,0.4,0.246,0.305,0.3693
+http-V6-bodyfix-search_body,2026-12-24T18:46:39,train,Roman aqueducts engineering innovation,100,0.0,0.1,0.077,0.0,0.3891
+http-V6-bodyfix-search_body,2026-12-24T18:46:40,train,Samurai code Bushido Japan,100,0.6,0.5,0.244,0.347,0.3962
+http-V6-bodyfix-search_body,2026-12-24T18:46:40,train,Silk Road trade cultural exchange,100,0.4,0.2,0.104,0.165,0.5328
+http-V6-bodyfix-search_body,2026-12-24T18:46:40,train,Solar eclipse astronomy observation,100,0.0,0.0,0.052,0.0,0.3836
+http-V6-bodyfix-search_body,2026-12-24T18:46:41,train,Steam locomotive transportation history,100,0.0,0.1,0.026,0.0,0.3584
+http-V6-bodyfix-search_body,2026-12-24T18:46:41,train,Television invention broadcast media,100,0.0,0.1,0.101,0.0,0.4158
+http-V6-bodyfix-search_body,2026-12-24T18:46:42,train,Viking exploration North America,100,0.0,0.1,0.08,0.0,0.4397
+http-V6-bodyfix-search_body,2026-12-24T18:46:42,train,Wright brothers first flight,100,0.4,0.2,0.081,0.135,0.3824
+http-V6-bodyfix,2026-12-24T18:47:03,test,Ancient Egypt pyramids pharaohs,100,1.0,1.0,0.6,0.75,0.4202
+http-V6-bodyfix,2026-12-24T18:47:03,test,Fossil record paleontology evidence,100,1.0,0.9,0.535,0.697,0.5125
+http-V6-bodyfix,2026-12-24T18:47:03,test,Impressionism Monet Renoir,100,1.0,0.8,0.493,0.66,0.3683
+http-V6-bodyfix,2026-12-24T18:47:04,test,Industrial Revolution steam engines,100,1.0,0.8,0.347,0.515,0.4246
+http-V6-bodyfix,2026-12-24T18:47:04,test,Printing press invention Gutenberg,100,1.0,0.9,0.548,0.708,0.3937
+http-V6-bodyfix,2026-12-24T18:47:05,test,Renaissance architecture Florence Italy,100,1.0,0.9,0.473,0.642,0.3941
+http-V6-bodyfix,2026-12-24T18:47:05,test,Shakespeare plays Elizabethan theatre,100,0.8,0.7,0.355,0.492,0.4251
+http-V6-bodyfix,2026-12-24T18:47:05,test,Stonehenge prehistoric monument,100,1.0,0.8,0.433,0.604,0.354
+http-V6-bodyfix,2026-12-24T18:47:06,train,Ballet origins France Russia,100,1.0,0.9,0.454,0.624,0.4478
+http-V6-bodyfix,2026-12-24T18:47:06,train,Coffee history Ethiopia trade,100,1.0,0.8,0.521,0.685,0.4336
+http-V6-bodyfix,2026-12-24T18:47:07,train,Currency history gold standard,100,1.0,0.9,0.481,0.65,0.475
+http-V6-bodyfix,2026-12-24T18:47:07,train,DNA double helix discovery,100,0.8,0.8,0.507,0.621,0.3687
+http-V6-bodyfix,2026-12-24T18:47:08,train,Fossil fuels climate change,100,1.0,0.9,0.457,0.627,0.4073
+http-V6-bodyfix,2026-12-24T18:47:08,train,Gothic literature Mary Shelley,100,0.6,0.6,0.444,0.51,0.4416
+http-V6-bodyfix,2026-12-24T18:47:09,train,Great Fire of London 1666,100,1.0,1.0,0.637,0.778,0.5478
+http-V6-bodyfix,2026-12-24T18:47:09,train,Green Revolution agriculture yield,100,1.0,1.0,0.557,0.715,0.5585
+http-V6-bodyfix,2026-12-24T18:47:10,train,Mount Everest climbing expeditions,100,1.0,0.8,0.553,0.712,0.4989
+http-V6-bodyfix,2026-12-24T18:47:10,train,Nanotechnology materials science,100,1.0,0.9,0.444,0.615,0.5248
+http-V6-bodyfix,2026-12-24T18:47:10,train,Photography invention Daguerre,100,1.0,0.9,0.527,0.69,0.3784
+http-V6-bodyfix,2026-12-24T18:47:11,train,Quantum computing future technology,100,0.6,0.7,0.507,0.55,0.645
+http-V6-bodyfix,2026-12-24T18:47:12,train,Renaissance art Leonardo da Vinci,100,1.0,0.9,0.613,0.76,0.6137
+http-V6-bodyfix,2026-12-24T18:47:12,train,Robotics automation industry,100,0.8,0.7,0.411,0.543,0.6146
+http-V6-bodyfix,2026-12-24T18:47:13,train,Roman aqueducts engineering innovation,100,0.6,0.6,0.359,0.449,0.5687
+http-V6-bodyfix,2026-12-24T18:47:14,train,Samurai code Bushido Japan,100,1.0,0.8,0.378,0.549,0.5963
+http-V6-bodyfix,2026-12-24T18:47:14,train,Silk Road trade cultural exchange,100,0.8,0.7,0.442,0.569,0.6918
+http-V6-bodyfix,2026-12-24T18:47:15,train,Solar eclipse astronomy observation,100,0.8,0.7,0.395,0.529,0.4216
+http-V6-bodyfix,2026-12-24T18:47:15,train,Steam locomotive transportation history,100,0.6,0.4,0.311,0.41,0.6999
+http-V6-bodyfix,2026-12-24T18:47:16,train,Television invention broadcast media,100,0.8,0.5,0.228,0.355,0.6031
+http-V6-bodyfix,2026-12-24T18:47:17,train,Viking exploration North America,100,0.8,0.9,0.56,0.659,0.8207
+http-V6-bodyfix,2026-12-24T18:47:18,train,Wright brothers first flight,100,1.0,0.9,0.648,0.786,1.226
+http-V6-bodyfix-run2,2026-12-24T18:48:24,test,Ancient Egypt pyramids pharaohs,100,1.0,1.0,0.6,0.75,0.3671
+http-V6-bodyfix-run2,2026-12-24T18:48:24,test,Fossil record paleontology evidence,100,1.0,0.9,0.535,0.697,0.4988
+http-V6-bodyfix-run2,2026-12-24T18:48:25,test,Impressionism Monet Renoir,100,1.0,0.8,0.493,0.66,0.4086
+http-V6-bodyfix-run2,2026-12-24T18:48:25,test,Industrial Revolution steam engines,100,1.0,0.8,0.347,0.515,0.6155
+http-V6-bodyfix-run2,2026-12-24T18:48:26,test,Printing press invention Gutenberg,100,1.0,0.9,0.548,0.708,0.394
+http-V6-bodyfix-run2,2026-12-24T18:48:26,test,Renaissance architecture Florence Italy,100,1.0,0.9,0.473,0.642,0.3851
+http-V6-bodyfix-run2,2026-12-24T18:48:27,test,Shakespeare plays Elizabethan theatre,100,0.8,0.7,0.355,0.492,0.4485
+http-V6-bodyfix-run2,2026-12-24T18:48:27,test,Stonehenge prehistoric monument,100,1.0,0.8,0.433,0.604,0.4103
+http-V6-bodyfix-run2,2026-12-24T18:48:28,train,Ballet origins France Russia,100,1.0,0.9,0.454,0.624,0.4765
+http-V6-bodyfix-run2,2026-12-24T18:48:28,train,Coffee history Ethiopia trade,100,1.0,0.8,0.521,0.685,0.4387
+http-V6-bodyfix-run2,2026-12-24T18:48:29,train,Currency history gold standard,100,1.0,0.9,0.481,0.65,0.5147
+http-V6-bodyfix-run2,2026-12-24T18:48:29,train,DNA double helix discovery,100,0.8,0.8,0.507,0.621,0.3752
+http-V6-bodyfix-run2,2026-12-24T18:48:29,train,Fossil fuels climate change,100,1.0,0.9,0.457,0.627,0.4004
+http-V6-bodyfix-run2,2026-12-24T18:48:30,train,Gothic literature Mary Shelley,100,0.6,0.6,0.444,0.51,0.4133
+http-V6-bodyfix-run2,2026-12-24T18:48:30,train,Great Fire of London 1666,100,1.0,1.0,0.637,0.778,0.551
+http-V6-bodyfix-run2,2026-12-24T18:48:31,train,Green Revolution agriculture yield,100,1.0,1.0,0.557,0.715,0.3944
+http-V6-bodyfix-run2,2026-12-24T18:48:31,train,Mount Everest climbing expeditions,100,1.0,0.8,0.553,0.712,0.4405
+http-V6-bodyfix-run2,2026-12-24T18:48:32,train,Nanotechnology materials science,100,1.0,0.9,0.444,0.615,0.547
+http-V6-bodyfix-run2,2026-12-24T18:48:32,train,Photography invention Daguerre,100,1.0,0.9,0.527,0.69,0.3577
+http-V6-bodyfix-run2,2026-12-24T18:48:33,train,Quantum computing future technology,100,0.6,0.7,0.507,0.55,0.4927
+http-V6-bodyfix-run2,2026-12-24T18:48:33,train,Renaissance art Leonardo da Vinci,100,1.0,0.9,0.613,0.76,0.3923
+http-V6-bodyfix-run2,2026-12-24T18:48:33,train,Robotics automation industry,100,0.8,0.7,0.411,0.543,0.3876
+http-V6-bodyfix-run2,2026-12-24T18:48:34,train,Roman aqueducts engineering innovation,100,0.6,0.6,0.359,0.449,0.4799
+http-V6-bodyfix-run2,2026-12-24T18:48:34,train,Samurai code Bushido Japan,100,1.0,0.8,0.378,0.549,0.3957
+http-V6-bodyfix-run2,2026-12-24T18:48:35,train,Silk Road trade cultural exchange,100,0.8,0.7,0.442,0.569,0.5112
+http-V6-bodyfix-run2,2026-12-24T18:48:35,train,Solar eclipse astronomy observation,100,0.8,0.7,0.395,0.529,0.3661
+http-V6-bodyfix-run2,2026-12-24T18:48:36,train,Steam locomotive transportation history,100,0.6,0.4,0.311,0.41,0.4636
+http-V6-bodyfix-run2,2026-12-24T18:48:36,train,Television invention broadcast media,100,0.8,0.5,0.228,0.355,0.4278
+http-V6-bodyfix-run2,2026-12-24T18:48:36,train,Viking exploration North America,100,0.8,0.9,0.56,0.659,0.4828
+http-V6-bodyfix-run2,2026-12-24T18:48:37,train,Wright brothers first flight,100,1.0,0.9,0.648,0.786,0.4949
+http-V7-restart-check,2026-12-24T19:26:31,test,Ancient Egypt pyramids pharaohs,100,1.0,1.0,0.6,0.75,0.3946
+http-V7-restart-check,2026-12-24T19:26:32,test,Fossil record paleontology evidence,100,1.0,0.9,0.535,0.697,0.4975
+http-V7-restart-check,2026-12-24T19:26:32,test,Impressionism Monet Renoir,100,1.0,0.8,0.493,0.66,0.3614
+http-V7-restart-check,2026-12-24T19:26:32,test,Industrial Revolution steam engines,100,1.0,0.8,0.347,0.515,0.4759
+http-V7-restart-check,2026-12-24T19:26:33,test,Printing press invention Gutenberg,100,1.0,0.9,0.548,0.708,0.5066
+http-V7-restart-check,2026-12-24T19:26:33,test,Renaissance architecture Florence Italy,100,1.0,0.9,0.473,0.642,0.5166
+http-V7-restart-check,2026-12-24T19:26:34,test,Shakespeare plays Elizabethan theatre,100,0.8,0.7,0.355,0.492,0.5954
+http-V7-restart-check,2026-12-24T19:26:34,test,Stonehenge prehistoric monument,100,1.0,0.8,0.433,0.604,0.3541
+http-V7-restart-check,2026-12-24T19:26:35,train,Ballet origins France Russia,100,1.0,0.9,0.454,0.624,0.6251
+http-V7-restart-check,2026-12-24T19:26:36,train,Coffee history Ethiopia trade,100,1.0,0.8,0.521,0.685,0.5704
+http-V7-restart-check,2026-12-24T19:26:36,train,Currency history gold standard,100,1.0,0.9,0.481,0.65,0.4955
+http-V7-restart-check,2026-12-24T19:26:37,train,DNA double helix discovery,100,0.8,0.8,0.507,0.621,0.4926
+http-V7-restart-check,2026-12-24T19:26:37,train,Fossil fuels climate change,100,1.0,0.9,0.457,0.627,0.4148
+http-V7-restart-check,2026-12-24T19:26:37,train,Gothic literature Mary Shelley,100,0.6,0.6,0.444,0.51,0.4423
+http-V7-restart-check,2026-12-24T19:26:38,train,Great Fire of London 1666,100,1.0,1.0,0.637,0.778,0.5515
+http-V7-restart-check,2026-12-24T19:26:38,train,Green Revolution agriculture yield,100,1.0,1.0,0.557,0.715,0.4386
+http-V7-restart-check,2026-12-24T19:26:39,train,Mount Everest climbing expeditions,100,1.0,0.8,0.553,0.712,0.3842
+http-V7-restart-check,2026-12-24T19:26:39,train,Nanotechnology materials science,100,1.0,0.9,0.444,0.615,0.4298
+http-V7-restart-check,2026-12-24T19:26:40,train,Photography invention Daguerre,100,1.0,0.9,0.527,0.69,0.4739
+http-V7-restart-check,2026-12-24T19:26:40,train,Quantum computing future technology,100,0.6,0.7,0.507,0.55,0.5734
+http-V7-restart-check,2026-12-24T19:26:41,train,Renaissance art Leonardo da Vinci,100,1.0,0.9,0.613,0.76,0.4664
+http-V7-restart-check,2026-12-24T19:26:41,train,Robotics automation industry,100,0.8,0.7,0.411,0.543,0.5014
+http-V7-restart-check,2026-12-24T19:26:42,train,Roman aqueducts engineering innovation,100,0.6,0.6,0.359,0.449,0.4713
+http-V7-restart-check,2026-12-24T19:26:42,train,Samurai code Bushido Japan,100,1.0,0.8,0.378,0.549,0.4107
+http-V7-restart-check,2026-12-24T19:26:43,train,Silk Road trade cultural exchange,100,0.8,0.7,0.442,0.569,0.6184
+http-V7-restart-check,2026-12-24T19:26:43,train,Solar eclipse astronomy observation,100,0.8,0.7,0.395,0.529,0.3838
+http-V7-restart-check,2026-12-24T19:26:44,train,Steam locomotive transportation history,100,0.6,0.4,0.311,0.41,0.5469
+http-V7-restart-check,2026-12-24T19:26:44,train,Television invention broadcast media,100,0.8,0.5,0.228,0.355,0.7024
+http-V7-restart-check,2026-12-24T19:26:45,train,Viking exploration North America,100,0.8,0.9,0.56,0.659,0.6164
+http-V7-restart-check,2026-12-24T19:26:45,train,Wright brothers first flight,100,1.0,0.9,0.648,0.786,0.5315
+http-V7-restart-check-search_body,2026-12-24T19:26:46,test,Ancient Egypt pyramids pharaohs,100,0.2,0.2,0.075,0.109,0.411
+http-V7-restart-check-search_body,2026-12-24T19:26:46,test,Fossil record paleontology evidence,100,0.0,0.0,0.057,0.0,0.3985
+http-V7-restart-check-search_body,2026-12-24T19:26:47,test,Impressionism Monet Renoir,100,0.4,0.3,0.289,0.336,0.3354
+http-V7-restart-check-search_body,2026-12-24T19:26:47,test,Industrial Revolution steam engines,100,0.4,0.4,0.266,0.32,0.3741
+http-V7-restart-check-search_body,2026-12-24T19:26:48,test,Printing press invention Gutenberg,100,0.4,0.4,0.219,0.283,0.4463
+http-V7-restart-check-search_body,2026-12-24T19:26:48,test,Renaissance architecture Florence Italy,100,0.6,0.4,0.184,0.282,0.3848
+http-V7-restart-check-search_body,2026-12-24T19:26:48,test,Shakespeare plays Elizabethan theatre,100,0.4,0.3,0.152,0.22,0.4148
+http-V7-restart-check-search_body,2026-12-24T19:26:49,test,Stonehenge prehistoric monument,100,0.6,0.5,0.297,0.397,0.3528
+http-V7-restart-check-search_body,2026-12-24T19:26:49,train,Ballet origins France Russia,100,0.0,0.1,0.133,0.0,0.4149
+http-V7-restart-check-search_body,2026-12-24T19:26:50,train,Coffee history Ethiopia trade,100,0.6,0.6,0.302,0.402,0.5074
+http-V7-restart-check-search_body,2026-12-24T19:26:50,train,Currency history gold standard,100,0.0,0.1,0.101,0.0,0.3824
+http-V7-restart-check-search_body,2026-12-24T19:26:50,train,DNA double helix discovery,100,0.4,0.3,0.225,0.288,0.3677
+http-V7-restart-check-search_body,2026-12-24T19:26:51,train,Fossil fuels climate change,100,0.4,0.2,0.114,0.177,0.3739
+http-V7-restart-check-search_body,2026-12-24T19:26:51,train,Gothic literature Mary Shelley,100,0.2,0.1,0.083,0.117,0.3795
+http-V7-restart-check-search_body,2026-12-24T19:26:52,train,Great Fire of London 1666,100,0.4,0.5,0.202,0.268,0.4554
+http-V7-restart-check-search_body,2026-12-24T19:26:52,train,Green Revolution agriculture yield,100,0.0,0.2,0.076,0.0,0.3839
+http-V7-restart-check-search_body,2026-12-24T19:26:52,train,Mount Everest climbing expeditions,100,0.2,0.2,0.211,0.205,0.3535
+http-V7-restart-check-search_body,2026-12-24T19:26:53,train,Nanotechnology materials science,100,1.0,0.8,0.278,0.435,0.3739
+http-V7-restart-check-search_body,2026-12-24T19:26:53,train,Photography invention Daguerre,100,0.4,0.4,0.25,0.308,0.36
+http-V7-restart-check-search_body,2026-12-24T19:26:53,train,Quantum computing future technology,100,0.4,0.3,0.269,0.322,0.3972
+http-V7-restart-check-search_body,2026-12-24T19:26:54,train,Renaissance art Leonardo da Vinci,100,0.0,0.1,0.107,0.0,0.3842
+http-V7-restart-check-search_body,2026-12-24T19:26:54,train,Robotics automation industry,100,0.4,0.4,0.246,0.305,0.3692
+http-V7-restart-check-search_body,2026-12-24T19:26:55,train,Roman aqueducts engineering innovation,100,0.0,0.1,0.077,0.0,0.3695
+http-V7-restart-check-search_body,2026-12-24T19:26:55,train,Samurai code Bushido Japan,100,0.6,0.5,0.244,0.347,0.4291
+http-V7-restart-check-search_body,2026-12-24T19:26:55,train,Silk Road trade cultural exchange,100,0.4,0.2,0.104,0.165,0.4302
+http-V7-restart-check-search_body,2026-12-24T19:26:56,train,Solar eclipse astronomy observation,100,0.0,0.0,0.052,0.0,0.3822
+http-V7-restart-check-search_body,2026-12-24T19:26:56,train,Steam locomotive transportation history,100,0.0,0.1,0.026,0.0,0.3497
+http-V7-restart-check-search_body,2026-12-24T19:26:57,train,Television invention broadcast media,100,0.0,0.1,0.101,0.0,0.4712
+http-V7-restart-check-search_body,2026-12-24T19:26:57,train,Viking exploration North America,100,0.0,0.1,0.08,0.0,0.4468
+http-V7-restart-check-search_body,2026-12-24T19:26:58,train,Wright brothers first flight,100,0.4,0.2,0.081,0.135,0.7791
+http-V7-restart-check-search_title,2026-12-24T19:26:59,test,Ancient Egypt pyramids pharaohs,2339,0.8,0.4,0.125,0.216,1.164
+http-V7-restart-check-search_title,2026-12-24T19:27:00,test,Fossil record paleontology evidence,2726,0.2,0.3,0.084,0.118,0.9096
+http-V7-restart-check-search_title,2026-12-24T19:27:00,test,Impressionism Monet Renoir,112,0.6,0.3,0.116,0.194,0.3357
+http-V7-restart-check-search_title,2026-12-24T19:27:01,test,Industrial Revolution steam engines,3382,0.8,0.4,0.107,0.189,0.8679
+http-V7-restart-check-search_title,2026-12-24T19:27:02,test,Printing press invention Gutenberg,2137,0.6,0.3,0.137,0.223,0.6768
+http-V7-restart-check-search_title,2026-12-24T19:27:03,test,Renaissance architecture Florence Italy,5628,0.8,0.6,0.211,0.334,1.1303
+http-V7-restart-check-search_title,2026-12-24T19:27:04,test,Shakespeare plays Elizabethan theatre,5091,0.0,0.1,0.127,0.0,1.012
+http-V7-restart-check-search_title,2026-12-24T19:27:05,test,Stonehenge prehistoric monument,1979,0.2,0.1,0.054,0.085,0.8584
+http-V7-restart-check-search_title,2026-12-24T19:27:06,train,Ballet origins France Russia,8114,0.0,0.0,0.0,0.0,1.224
+http-V7-restart-check-search_title,2026-12-24T19:27:07,train,Coffee history Ethiopia trade,3587,0.2,0.2,0.082,0.116,0.8791
+http-V7-restart-check-search_title,2026-12-24T19:27:08,train,Currency history gold standard,4664,0.6,0.3,0.101,0.173,0.851
+http-V7-restart-check-search_title,2026-12-24T19:27:09,train,DNA double helix discovery,2484,0.4,0.3,0.169,0.238,0.8647
+http-V7-restart-check-search_title,2026-12-24T19:27:10,train,Fossil fuels climate change,2003,0.2,0.2,0.171,0.184,0.8673
+http-V7-restart-check-search_title,2026-12-24T19:27:11,train,Gothic literature Mary Shelley,10400,0.4,0.3,0.083,0.137,1.2817
+http-V7-restart-check-search_title,2026-12-24T19:27:12,train,Great Fire of London 1666,16268,0.8,0.8,0.289,0.425,1.3543
+http-V7-restart-check-search_title,2026-12-24T19:27:14,train,Green Revolution agriculture yield,9437,0.6,0.6,0.152,0.243,1.2363
+http-V7-restart-check-search_title,2026-12-24T19:27:15,train,Mount Everest climbing expeditions,9044,0.8,0.6,0.368,0.504,1.3721
+http-V7-restart-check-search_title,2026-12-24T19:27:16,train,Nanotechnology materials science,6029,0.2,0.1,0.056,0.087,1.0668
+http-V7-restart-check-search_title,2026-12-24T19:27:17,train,Photography invention Daguerre,401,0.4,0.2,0.139,0.206,0.4939
+http-V7-restart-check-search_title,2026-12-24T19:27:18,train,Quantum computing future technology,6811,0.6,0.3,0.149,0.239,1.231
+http-V7-restart-check-search_title,2026-12-24T19:27:19,train,Renaissance art Leonardo da Vinci,7847,0.4,0.4,0.24,0.3,1.1917
+http-V7-restart-check-search_title,2026-12-24T19:27:20,train,Robotics automation industry,1821,0.4,0.2,0.082,0.136,0.8489
+http-V7-restart-check-search_title,2026-12-24T19:27:21,train,Roman aqueducts engineering innovation,9135,0.4,0.2,0.077,0.129,1.2706
+http-V7-restart-check-search_title,2026-12-24T19:27:22,train,Samurai code Bushido Japan,6622,0.4,0.2,0.054,0.095,1.0409
+http-V7-restart-check-search_title,2026-12-24T19:27:23,train,Silk Road trade cultural exchange,17666,0.4,0.3,0.078,0.131,1.2542
+http-V7-restart-check-search_title,2026-12-24T19:27:24,train,Solar eclipse astronomy observation,3002,0.0,0.1,0.105,0.0,0.8371
+http-V7-restart-check-search_title,2026-12-24T19:27:25,train,Steam locomotive transportation history,2091,0.2,0.1,0.026,0.046,0.8304
+http-V7-restart-check-search_title,2026-12-24T19:27:26,train,Television invention broadcast media,8677,0.2,0.1,0.051,0.081,1.2388
+http-V7-restart-check-search_title,2026-12-24T19:27:28,train,Viking exploration North America,23140,0.2,0.2,0.08,0.114,1.419
+http-V7-restart-check-search_title,2026-12-24T19:27:29,train,Wright brothers first flight,7191,0.8,0.6,0.216,0.34,1.0122
+http-V7-restart-check-search_anchor,2026-12-24T19:27:30,test,Ancient Egypt pyramids pharaohs,31598,0.6,0.3,0.075,0.133,1.4721
+http-V7-restart-check-search_anchor,2026-12-24T19:27:32,test,Fossil record paleontology evidence,42225,0.6,0.3,0.084,0.147,2.108
+http-V7-restart-check-search_anchor,2026-12-24T19:27:33,test,Impressionism Monet Renoir,4228,0.0,0.0,0.0,0.0,0.9232
+http-V7-restart-check-search_anchor,2026-12-24T19:27:35,test,Industrial Revolution steam engines,66027,0.0,0.0,0.0,0.0,1.8425
+http-V7-restart-check-search_anchor,2026-12-24T19:27:39,test,Printing press invention Gutenberg,72703,0.8,0.5,0.165,0.274,3.8323
+http-V7-restart-check-search_anchor,2026-12-24T19:27:41,test,Renaissance architecture Florence Italy,68882,0.0,0.0,0.0,0.0,2.1159
+http-V7-restart-check-search_anchor,2026-12-24T19:27:43,test,Shakespeare plays Elizabethan theatre,73559,0.6,0.3,0.127,0.21,1.6719
+http-V7-restart-check-search_anchor,2026-12-24T19:27:44,test,Stonehenge prehistoric monument,6746,0.2,0.1,0.027,0.048,1.0112
+http-V7-restart-check-search_anchor,2026-12-24T19:27:52,train,Ballet origins France Russia,107134,0.0,0.0,0.0,0.0,8.1244
+http-V7-restart-check-search_anchor,2026-12-24T19:27:54,train,Coffee history Ethiopia trade,36584,0.0,0.0,0.0,0.0,2.3205
+http-V7-restart-check-search_anchor,2026-12-24T19:27:56,train,Currency history gold standard,47701,0.8,0.6,0.152,0.255,1.5599
+http-V7-restart-check-search_anchor,2026-12-24T19:27:57,train,DNA double helix discovery,16116,0.8,0.4,0.141,0.24,1.2143
+http-V7-restart-check-search_anchor,2026-12-24T19:27:59,train,Fossil fuels climate change,18563,0.8,0.6,0.171,0.282,1.228
+http-V7-restart-check-search_anchor,2026-12-24T19:28:00,train,Gothic literature Mary Shelley,38753,0.0,0.1,0.028,0.0,1.382
+http-V7-restart-check-search_anchor,2026-12-24T19:28:04,train,Great Fire of London 1666,239752,0.2,0.1,0.029,0.051,4.3747
+http-V7-restart-check-search_anchor,2026-12-24T19:28:07,train,Green Revolution agriculture yield,61703,0.2,0.3,0.101,0.134,2.3746
+http-V7-restart-check-search_anchor,2026-12-24T19:28:10,train,Mount Everest climbing expeditions,54520,0.8,0.7,0.184,0.299,3.6005
+http-V7-restart-check-search_anchor,2026-12-24T19:28:12,train,Nanotechnology materials science,46216,0.2,0.2,0.056,0.087,1.5341
+http-V7-restart-check-search_anchor,2026-12-24T19:28:13,train,Photography invention Daguerre,8035,0.2,0.1,0.028,0.049,1.007
+http-V7-restart-check-search_anchor,2026-12-24T19:28:15,train,Quantum computing future technology,113309,0.0,0.0,0.0,0.0,1.9251
+http-V7-restart-check-search_anchor,2026-12-24T19:28:20,train,Renaissance art Leonardo da Vinci,78632,0.0,0.0,0.0,0.0,4.7024
+http-V7-restart-check-search_anchor,2026-12-24T19:28:26,train,Robotics automation industry,93081,0.0,0.0,0.0,0.0,6.4151
+http-V7-restart-check-search_anchor,2026-12-24T19:28:28,train,Roman aqueducts engineering innovation,75213,0.0,0.0,0.0,0.0,1.8771
+http-V7-restart-check-search_anchor,2026-12-24T19:28:31,train,Samurai code Bushido Japan,95242,0.2,0.1,0.027,0.048,3.1288
+http-V7-restart-check-search_anchor,2026-12-24T19:28:33,train,Silk Road trade cultural exchange,118598,0.0,0.0,0.0,0.0,1.8893
+http-V7-restart-check-search_anchor,2026-12-24T19:28:34,train,Solar eclipse astronomy observation,15253,0.2,0.2,0.052,0.083,1.1829
+http-V7-restart-check-search_anchor,2026-12-24T19:28:37,train,Steam locomotive transportation history,35846,0.0,0.0,0.0,0.0,2.7707
+http-V7-restart-check-search_anchor,2026-12-24T19:28:39,train,Television invention broadcast media,186007,0.0,0.0,0.0,0.0,2.2628
+http-V7-restart-check-search_anchor,2026-12-24T19:28:46,train,Viking exploration North America,224346,0.2,0.1,0.026,0.046,6.598
+http-V7-restart-check-search_anchor,2026-12-24T19:28:48,train,Wright brothers first flight,32093,0.0,0.0,0.0,0.0,2.2986

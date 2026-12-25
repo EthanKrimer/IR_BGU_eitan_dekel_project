@@ -1,0 +1,21 @@
+# Python 3.12. Install with: pip install -r requirements.txt
+
+# Search server (the VM installs these; see deploy/vm_startup.sh)
+flask==2.0.2
+werkzeug==2.3.8
+nltk>=3.6.3
+numpy>=2.5.4
+
+# Offline build (run on Dataproc; local runs on the 2,000-article sample)
+pyspark>=3.5,<3.6
+google-cloud-storage>=3.17.2
+pandas>=3.1.1
+pyarrow>=26.0.1
+
+# Evaluation, graphs and tests
+requests>=2.34.2
+matplotlib>=3.11.2
+pytest>=9.2.0
+
+# Reranking experiment only (eval/rerank_experiment.py)
+# sentence-transformers>=6.3.0
